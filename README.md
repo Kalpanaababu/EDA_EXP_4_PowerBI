@@ -71,6 +71,8 @@ Create the following measures:
 
 **Output**
 
+<img width="1647" height="931" alt="image" src="https://github.com/user-attachments/assets/4a11a07a-41a2-45e7-bcf5-bc68b944b187" />
+
 
 **Result**
 Thus, the sales data was successfully prepared and analyzed using Power BI. Bivariat
